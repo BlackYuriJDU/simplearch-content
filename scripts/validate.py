@@ -116,19 +116,24 @@ def validate_categories():
             if pkg["source"] not in PACKAGE_SOURCES:
                 err(f"{where}: source {pkg['source']!r} not one of "
                     f"{list(PACKAGE_SOURCES)}")
+            # A bad packageName is reported and the entry's other checks
+            # still run, so one run lists every problem in it (#9).
             pname = pkg["packageName"]
+            pname_tokens = []
             if not isinstance(pname, str) or not pname.split():
                 err(f"{where}: packageName must be a non-empty string")
-                continue
-            for token in pname.split():
-                if not PACKAGE_NAME_RE.match(token):
-                    err(f"{where}: packageName token {token!r} is not a "
-                        f"valid package name (want {PACKAGE_NAME_RE.pattern})")
-            if pname in seen_package_names and \
-                    pname not in ALLOWED_DUPLICATE_PACKAGE_NAMES:
-                err(f"{where}: duplicate packageName {pname!r} "
-                    f"(also {seen_package_names[pname]})")
-            seen_package_names.setdefault(pname, where)
+            else:
+                pname_tokens = pname.split()
+                for token in pname_tokens:
+                    if not PACKAGE_NAME_RE.match(token):
+                        err(f"{where}: packageName token {token!r} is not a "
+                            f"valid package name (want "
+                            f"{PACKAGE_NAME_RE.pattern})")
+                if pname in seen_package_names and \
+                        pname not in ALLOWED_DUPLICATE_PACKAGE_NAMES:
+                    err(f"{where}: duplicate packageName {pname!r} "
+                        f"(also {seen_package_names[pname]})")
+                seen_package_names.setdefault(pname, where)
             extra_tokens = []
             extras = pkg.get("extraPackages")
             if extras is not None:
@@ -147,11 +152,13 @@ def validate_categories():
                         else:
                             extra_tokens.append(extra["name"])
                     if len(set(extra_tokens)) != len(extra_tokens) or \
-                            set(extra_tokens) & set(pname.split()):
+                            set(extra_tokens) & set(pname_tokens):
                         err(f"{where}: extraPackages duplicates a package "
                             f"already in packageName/extraPackages")
-            if " + " in pkg["name"] and \
-                    len(pname.split()) + len(extra_tokens) < 2 and \
+            # Skipped when packageName itself is invalid: that error already
+            # says what to fix, and the bundle count would only repeat it.
+            if pname_tokens and " + " in pkg["name"] and \
+                    len(pname_tokens) + len(extra_tokens) < 2 and \
                     pkg["id"] not in ALLOWED_SINGLE_TOKEN_BUNDLES:
                 err(f"{where}: bundle name {pkg['name']!r} but only "
                     f"{pname!r} installs; the rest of the bundle is missing")
