@@ -106,7 +106,7 @@
     {
       "id": "gpu-vm-virtio",
       "name": "Virtual Machine (QEMU / KVM / VirtualBox)",
-      "packageName": "mesa xf86-video-vmware spice-vdagent qemu-guest-agent",
+      "packageName": "mesa spice-vdagent qemu-guest-agent",
       "source": "repo",
       "description": "Optimized guest drivers and clipboard/resolution synchronization daemons for running Arch inside a VM.",
       "pros": [

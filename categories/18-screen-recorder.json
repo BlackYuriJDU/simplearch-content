@@ -18,7 +18,7 @@
       "id": "gpu-screen-recorder",
       "name": "GPU Screen Recorder (Recommended)",
       "packageName": "gpu-screen-recorder",
-      "source": "aur",
+      "source": "repo",
       "description": "Extremely fast screen recorder utilizing NVENC/AMF/VAAPI hardware video encoders. Records with nearly 0% CPU overhead like ShadowPlay.",
       "pros": [
         "Almost zero performance impact while gaming",

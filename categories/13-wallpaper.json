@@ -72,7 +72,7 @@
       "id": "mpvpaper",
       "name": "mpvpaper",
       "packageName": "mpvpaper",
-      "source": "repo",
+      "source": "aur",
       "description": "Video wallpaper utility utilizing mpv hardware video decoding as a live desktop background.",
       "pros": [
         "Full live video loops (MP4, MKV) as desktop wallpaper",

@@ -67,7 +67,7 @@
       "id": "ly",
       "name": "Ly Display Manager",
       "packageName": "ly",
-      "source": "aur",
+      "source": "repo",
       "description": "Compact ncurses-like TUI display manager with a retro terminal matrix aesthetic.",
       "pros": [
         "Lightweight C implementation",

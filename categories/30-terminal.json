@@ -43,7 +43,7 @@
       "id": "ghostty",
       "name": "Ghostty",
       "packageName": "ghostty",
-      "source": "aur",
+      "source": "repo",
       "description": "Fast, feature-rich, cross-platform terminal emulator written in Zig with native platform UI and GPU rendering.",
       "pros": [
         "Modern Zig performance",

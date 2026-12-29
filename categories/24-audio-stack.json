@@ -65,7 +65,7 @@
       "id": "pwvucontrol",
       "name": "pwvucontrol",
       "packageName": "pwvucontrol",
-      "source": "repo",
+      "source": "aur",
       "description": "Native PipeWire volume control written in Rust and GTK4 with responsive VU meters.",
       "pros": [
         "Modern GTK4 interface",

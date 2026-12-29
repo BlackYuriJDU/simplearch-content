@@ -61,7 +61,7 @@
       "id": "opensnitch",
       "name": "Opensnitch (Application Firewall)",
       "packageName": "opensnitch",
-      "source": "aur",
+      "source": "repo",
       "description": "Interactive application firewall (Little Snitch clone) that prompts whenever a program attempts an outbound network connection.",
       "pros": [
         "Notifies you in real-time when apps phone home",
