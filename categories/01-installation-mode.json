@@ -19,11 +19,10 @@
       "name": "Mode 2: Minimal Base + SimpleArch (Recommended)",
       "packageName": "minimal-base",
       "source": "repo",
-      "description": "Official archinstall with the Minimal profile. SimpleArch manages GPU drivers, compositor, modular shell daemons, and baseline dotfiles without conflicts.",
+      "description": "Official archinstall with the Minimal profile. SimpleArch manages GPU drivers, compositor, modular shell daemons without conflicts.",
       "pros": [
         "Zero package collisions or pre-installed bloat",
-        "Complete control over GPU driver stack and Wayland engine",
-        "Non-destructive dotfile backups with .bak extensions"
+        "Complete control over GPU driver stack and Wayland engine"
       ],
       "cons": [
         "Requires post-install script run on first reboot into Arch"
