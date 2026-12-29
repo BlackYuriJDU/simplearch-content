@@ -70,7 +70,7 @@
       "id": "de-cosmic",
       "name": "System76 COSMIC Desktop",
       "packageName": "cosmic-session",
-      "source": "aur",
+      "source": "repo",
       "description": "Brand new Rust-based modular Wayland desktop environment engineered by System76.",
       "pros": [
         "Memory-safe Rust architecture",

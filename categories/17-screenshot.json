@@ -63,7 +63,7 @@
       "id": "hyprshot",
       "name": "hyprshot",
       "packageName": "hyprshot",
-      "source": "aur",
+      "source": "repo",
       "description": "Hyprland-specific CLI utility that easily captures active windows, monitors, or regions with zero configuration.",
       "pros": [
         "Automatic active window border detection",

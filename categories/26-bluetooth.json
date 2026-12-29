@@ -42,7 +42,7 @@
       "id": "overskride",
       "name": "Overskride",
       "packageName": "overskride",
-      "source": "repo",
+      "source": "aur",
       "description": "Modern Bluetooth client written in Rust and GTK4/libadwaita.",
       "pros": [
         "Beautiful modern UI",
@@ -61,7 +61,7 @@
     {
       "id": "bluetui",
       "name": "bluetui (TUI Bluetooth Manager)",
-      "packageName": "bluetui-bin",
+      "packageName": "bluetuith-bin",
       "source": "aur",
       "description": "Ratatui-based interactive terminal client for managing Bluetooth devices.",
       "pros": [

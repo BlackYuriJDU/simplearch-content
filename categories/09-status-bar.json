@@ -50,7 +50,7 @@
       "id": "quickshell",
       "name": "Quickshell",
       "packageName": "quickshell",
-      "source": "aur",
+      "source": "repo",
       "description": "Next-generation programmable desktop shell framework powered by QtQuick, QML, and JavaScript. Build full reactive HUDs and visual instruments.",
       "pros": [
         "Complete reactive UI programming with QML & JS",
@@ -75,7 +75,7 @@
       "id": "eww",
       "name": "Eww (ElKowar's Wacky Widgets)",
       "packageName": "eww",
-      "source": "repo",
+      "source": "aur",
       "description": "Standalone widget system written in Rust using Yuck syntax and SCSS styling.",
       "pros": [
         "Extremely flexible widget canvas",
@@ -98,7 +98,7 @@
       "id": "yambar",
       "name": "Yambar",
       "packageName": "yambar",
-      "source": "repo",
+      "source": "aur",
       "description": "Modular, ultra-minimal status panel for X11 and Wayland with zero toolkit bloat.",
       "pros": [
         "Fast startup",

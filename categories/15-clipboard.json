@@ -42,7 +42,7 @@
     {
       "id": "clipse",
       "name": "clipse (TUI Clipboard Manager)",
-      "packageName": "clipse-bin",
+      "packageName": "clipse",
       "source": "aur",
       "description": "Keyboard-driven standalone TUI clipboard manager built in Go. Pops up in a small floating terminal scratchpad.",
       "pros": [
@@ -66,7 +66,7 @@
       "id": "clipman",
       "name": "clipman",
       "packageName": "clipman",
-      "source": "repo",
+      "source": "aur",
       "description": "Simple, lightweight clipboard manager for Wayland focused purely on text snippets.",
       "pros": [
         "Minimalist",

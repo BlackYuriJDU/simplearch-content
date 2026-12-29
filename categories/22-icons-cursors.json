@@ -62,7 +62,7 @@
       "id": "yaru-icon-theme",
       "name": "Yaru Icon Theme",
       "packageName": "yaru-icon-theme",
-      "source": "repo",
+      "source": "aur",
       "description": "Ubuntu's signature Yaru icon theme for a sleek, familiar Linux desktop aesthetic.",
       "pros": [
         "Polished corporate finish",

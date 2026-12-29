@@ -93,7 +93,7 @@
       "id": "tofi",
       "name": "Tofi",
       "packageName": "tofi",
-      "source": "repo",
+      "source": "aur",
       "description": "Tiny, dynamic, pixel-perfect dmenu replacement for Wayland.",
       "pros": [
         "Super lightweight",

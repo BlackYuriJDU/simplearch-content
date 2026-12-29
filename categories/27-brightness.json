@@ -37,27 +37,6 @@
       ],
       "recommended": true,
       "isOmarchyDefault": true
-    },
-    {
-      "id": "asdcontrol",
-      "name": "asdcontrol",
-      "packageName": "asdcontrol-git",
-      "source": "aur",
-      "description": "Hardware controller for Apple Studio Display and external DDC/CI monitor brightness on Linux.",
-      "pros": [
-        "Controls Apple Studio Display hardware brightness directly",
-        "OmarchyOS default"
-      ],
-      "cons": [
-        "Specialized hardware target"
-      ],
-      "stabilityScore": 8,
-      "tags": [
-        "hardware",
-        "apple"
-      ],
-      "recommended": false,
-      "isOmarchyDefault": true
     }
   ]
 }
