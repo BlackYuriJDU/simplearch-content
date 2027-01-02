@@ -168,9 +168,11 @@ def validate_categories():
                         err(f"{where}: extraPackages duplicates a package "
                             f"already in packageName/extraPackages")
             for key in SERVICE_KEYS:
-                units = pkg.get(key)
-                if units is None:
+                # `key not in pkg`, not `is None`: a JSON null must fail
+                # here too, as it does in the app's compile-catalog.mjs.
+                if key not in pkg:
                     continue
+                units = pkg[key]
                 if not isinstance(units, list) or not units:
                     err(f"{where}: {key} must be a non-empty array of "
                         f"systemd unit names")

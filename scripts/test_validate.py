@@ -73,7 +73,7 @@ class ServiceTokens(unittest.TestCase):
                     self.assertIn(repr(pkg_id), found[0])
 
     def test_wrong_shape_fails(self):
-        for value in ("sshd", [], [3], {"a": 1}):
+        for value in ("sshd", [], [3], {"a": 1}, None):
             with self.subTest(value=value):
                 validate.errors.clear()
                 self.set_units("services", value)
